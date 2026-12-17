@@ -107,7 +107,7 @@ const ColophonPage: FC = () => {
             me to focus my energies on other aspects. I then made a
             whole lot of corrections and customisations to the code myself (e.g.
             swapping out the generated map component for the one I'd built for
-            the previous site). Now I find myself wanting to improve restructure
+            the previous site). Now I find myself wanting to improve and restructure
             a whole lot more stuff. Let it be known: "prompt first and fix later"
             is not a sustainable approach to building software.
           </p>
