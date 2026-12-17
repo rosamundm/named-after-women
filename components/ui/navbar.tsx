@@ -28,7 +28,7 @@ const Navbar: FC = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
 
-            {/* open drawer with navlinks from the right when the menu button is clicked */}
+            {/* open drawer from the right when the menu button is clicked */}
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
@@ -63,10 +63,7 @@ const Navbar: FC = () => {
             </Sheet>
 
           {/* main title */}
-          <Link
-            href="/"
-            className="text-4xl font-semibold"
-          >
+          <Link className="text-4xl font-semibold" href="/">
             Named After Women
           </Link>
 
