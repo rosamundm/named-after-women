@@ -19,8 +19,8 @@ const fixel = localFont({
 
 
 export const metadata: Metadata = {
-  title: 'named after women',
-  description: 'mapping out women\'s history in berlin',
+  title: 'Named After Women: Mapping out women\'s history in Berlin',
+  description: 'Mapping out women\'s history in Berlin',
 };
 
 const RootLayout: FC<{ children: React.ReactNode }> = ({ children }) => {

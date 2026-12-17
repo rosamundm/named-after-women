@@ -32,14 +32,6 @@ const Home: FC = async () => {
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-8">
         <div className="flex justify-between items-start mb-8">
-          <div className="text-center flex-1">
-            <h1 className="text-4xl font-bold tracking-tight mb-4">
-              named after women
-            </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              mapping out women's history in berlin
-            </p>
-          </div>
         </div>
         <div className="mb-8">
           <Card>

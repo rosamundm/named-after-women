@@ -74,6 +74,7 @@ const Navbar: FC = () => {
               </SheetContent>
             </Sheet>
           </div>
+          Named After Women
           <ThemeProvider>
             <ModeToggle />
           </ThemeProvider>

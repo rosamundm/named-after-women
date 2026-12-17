@@ -12,13 +12,13 @@ const Footer = () => {
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <MapPin className="h-6 w-6 text-primary" />
-              <span className="text-xl font-bold">named after women</span>
+              <span className="text-xl font-bold">Named After Women</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs">
-              mapping out women's history in berlin's streets
+              Mapping out where women's history is represented in Berlin's streets.
             </p>
             <p className="text-sm text-muted-foreground max-w-xs">
-              this website doesn't collect your data, so you don't need to agree to
+              This website doesn't collect your data, so you don't need to agree to
               anything. yay!
             </p>
           </div>
