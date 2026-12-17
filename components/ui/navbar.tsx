@@ -14,7 +14,7 @@ import { ThemeProvider } from './theme/theme-provider';
 
 const Navbar: FC = () => {
 
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState<boolean>(false);
 
   const navigation = [
     { name: 'Home', href: '/' },

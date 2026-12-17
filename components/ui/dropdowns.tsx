@@ -55,7 +55,7 @@ export const DropdownGroup: FC<DropdownGroupProps> = ({ data, filters, setFilter
                     value={filters?.tag || 'all'}
                     onValueChange={(value) => handleFilterChange('tag', value as Tag)}
                 >
-                    <Select.Trigger className="flex items-center justify-between w-full px-3 py-2 border rounded">
+                    <Select.Trigger className="bg-popover text-popover-foreground flex items-center justify-between w-full px-3 py-2 border rounded">
                         <Select.Value placeholder="All tags" />
                         <Select.Icon>
                             <ChevronDownIcon />
@@ -63,9 +63,7 @@ export const DropdownGroup: FC<DropdownGroupProps> = ({ data, filters, setFilter
                     </Select.Trigger>
 
                     <Select.Portal>
-                        <Select.Content className={`shadow-md rounded
-                            ${theme === "dark" ? "bg-black text-white" : "bg-white text-black"}
-                        `}>
+                        <Select.Content className="bg-popover text-popover-foreground shadow-md rounded">
                             <Select.Viewport>
                                 <Select.Item value="all" className={`flex items-center justify-between px-3 py-2
                                     ${theme === "dark" ? "hover:bg-violet-500" : "hover:bg-violet-300"}
@@ -103,7 +101,7 @@ export const DropdownGroup: FC<DropdownGroupProps> = ({ data, filters, setFilter
                     onValueChange={(value) => handleFilterChange('district', value as Borough)}
                     max-w
                 >
-                    <Select.Trigger className="flex items-center justify-between w-full px-3 py-2 border rounded">
+                    <Select.Trigger className="bg-popover text-popover-foreground flex items-center justify-between w-full px-3 py-2 border rounded">
                         <Select.Value placeholder="All boroughs" />
                         <Select.Icon>
                             <ChevronDownIcon />
@@ -111,9 +109,7 @@ export const DropdownGroup: FC<DropdownGroupProps> = ({ data, filters, setFilter
                     </Select.Trigger>
                                 
                     <Select.Portal>
-                        <Select.Content className={`shadow-md rounded
-                            ${theme === "dark" ? "bg-black text-white" : "bg-white text-black"}
-                        `}>
+                        <Select.Content className="bg-popover text-popover-foreground shadow-md rounded">
                             <Select.Viewport>
                                 <Select.Item value="all" className={`flex items-center justify-between px-3 py-2
                                     ${theme === "dark" ? "hover:bg-violet-500" : "hover:bg-violet-300"}
