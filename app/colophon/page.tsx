@@ -103,12 +103,13 @@ const ColophonPage: FC = () => {
             <a href="https://v0.dev/">
               <u>v0</u>
             </a>{' '}
-            to bootstrap the basic layout of the 2025 site to save myself the
-            headache of designing something to my specifications from scratch,
-            enabling me to focus my energies on other aspects. I then made a
+            to bootstrap the basic shell of the 2025 redesign to enable
+            me to focus my energies on other aspects. I then made a
             whole lot of corrections and customisations to the code myself (e.g.
             swapping out the generated map component for the one I'd built for
-            the previous site).
+            the previous site). Now I find myself wanting to improve restructure
+            a whole lot more stuff. Let it be known: "prompt first and fix later"
+            is not a sustainable approach to building software.
           </p>
           <p className="text-lg text-muted-foreground leading-relaxed">
             Above anything else, Named After Women is a project of passion. That includes
