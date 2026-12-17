@@ -19,6 +19,8 @@ const Navbar: FC = () => {
   const navigation = [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
+    { name: 'FAQ', href: '/faq' },
+    { name: 'Colophon', href: '/colophon' },
   ];
 
   return (
@@ -41,25 +43,37 @@ const Navbar: FC = () => {
                       <Link
                         key={item.name}
                         href={item.href}
-                        className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                        className="text-m font-medium text-muted-foreground hover:text-foreground transition-colors"
                         onClick={() => setIsOpen(false)}
                       >
                         {item.name}
                       </Link>
                     ))}
                   </div>
-                  <div className="pt-4 border-t"></div>
+
+                  <span className="text-xl font-bold">
+                    Named After Women
+                  </span>
+
+                  <p className="text-sm text-muted-foreground max-w-xs">
+                    Mapping out where women's history is represented in Berlin's streets.
+                  </p>
                 </div>
               </SheetContent>
             </Sheet>
 
-          <div className="text-3xl font-semibold">
+          {/* main title */}
+          <Link
+            href="/"
+            className="text-4xl font-semibold"
+          >
             Named After Women
-          </div>
+          </Link>
 
           <ThemeProvider>
             <ModeToggle />
           </ThemeProvider>
+
         </div>
       </div>
     </nav>

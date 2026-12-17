@@ -22,7 +22,7 @@ body {
     /* dropdowns */
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    
+
     --primary: 0 0% 9%;
     --primary-foreground: 0 0% 98%;
     --secondary: 0 0% 96.1%;
@@ -52,6 +52,7 @@ body {
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
+  /* dark mode values for :root variables */
   .dark {
     --background: 254 66% 15%;
     --foreground: 0 0% 100%;
@@ -64,7 +65,7 @@ body {
     --secondary: 0 0% 14.9%;
     --secondary-foreground: 0 0% 98%;
     --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 80%;
+    --muted-foreground: 234 71% 86%;
     --accent: 0 0% 14.9%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;

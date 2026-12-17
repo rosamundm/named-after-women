@@ -15,10 +15,10 @@ const AboutPage: FC = () => {
 
 
         <main className="space-y-8 pt-6">
-          <h2 className="text-xl font-bold mb-4">
+          <h2 className="text-2xl mb-4">
             Hello and welcome!
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             This is a project documenting all the streets in Berlin, Germany that
             are named after a woman. Why? Because {' '}
             <a href="https://www.rbb24.de/panorama/beitrag/2025/05/berlin-strassen-plaetze-namen-frauen-maenner-bezirke.html">
@@ -34,7 +34,7 @@ const AboutPage: FC = () => {
             .
           </p>
 
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             On top of this, while many of these names are well-known in Germany,
             in some cases there is little or no information about the person available in English.
             That makes no sense, since Berlin is known for being a city with residents
@@ -48,7 +48,7 @@ const AboutPage: FC = () => {
             Luxemburg; she has a whole street and a square. But they might not
             be aware of exactly how she shaped Berlin as we know it today.
           </p>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             After the dismantling of the Berlin Wall, swathes of vacant land sprung up not
             only along the parts where it had physically divided the city for 28
             years, but also in spaces where decrepit GDR-era buildings had been
@@ -63,7 +63,7 @@ const AboutPage: FC = () => {
             served to you by a Melburnian!
           </p>
 
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             Some other core concepts guiding this project are{' '}
               <a href="https://en.wikipedia.org/wiki/Digital_humanities">
                 <u>digital humanities</u>
@@ -76,17 +76,17 @@ const AboutPage: FC = () => {
               </a>.
           </p>
 
-          <h2 className="text-xl font-bold mb-4">
+          <h2 className="text-2xl mb-4">
             About the creator
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             <a href={getWebsite()}><u>My name is Rosamund</u></a>.
             I'm a Berlin-based software developer with a background in translation and
             writing, originally from the UK. I've always been obsessed with maps and
             streets, even designing my own towns as a kid...
           </p>
 
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             Since moving here more than a decade ago, my fascination
             has reached a whole new level, and luckily there's still quite a bit for
             me left to uncover. I got the idea for this project when on my
@@ -97,7 +97,7 @@ const AboutPage: FC = () => {
             how many of them were unknown in the English-speaking world.
           </p>
 
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-xl text-muted-foreground tracking-wide">
             Details about how I built the project are{' '}
             <a href="/colophon">
               <u>here</u>
