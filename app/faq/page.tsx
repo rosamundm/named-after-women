@@ -17,7 +17,7 @@ const FaqPage: FC = () => {
 
           <Accordion.Item value="item-1">
             <Accordion.Trigger className="group flex w-full items-center justify-between p-3">
-              <span className="text-l font-bold">
+              <span className="text-lg">
                 There's a famous Berlin street named after a princess that I can't
                 find on here. Why?
               </span>
@@ -28,7 +28,7 @@ const FaqPage: FC = () => {
               </span>
             </Accordion.Trigger>
             <Accordion.Content>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                Since there are so many such streets (among them Luisenstraße,
                Sophienstraße, and a surprising number of instances of
                Kaiserin-Augusta-Straße), and I have very limited time to work on
@@ -37,7 +37,7 @@ const FaqPage: FC = () => {
                like to focus my efforts on ordinary people who earned their
                recognition. Maybe when I'm done adding those, I'll add the others!
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                Also, for the people I <em>do</em> add, hopefully it goes without
                saying that I don't necessarily endorse every single thing they
                stood for.
@@ -47,7 +47,7 @@ const FaqPage: FC = () => {
 
           <Accordion.Item value="item-2">
             <Accordion.Trigger className="group flex w-full items-center justify-between p-3">
-              <span className="text-l font-bold">
+              <span className="text-lg">
                 I see a street missing. Shall I point this out to you?
               </span>
               <span className="transition-transform">
@@ -56,7 +56,7 @@ const FaqPage: FC = () => {
               </span>
             </Accordion.Trigger>
             <Accordion.Content>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                It's very likely already on my to-do list, but: yes, feel free! If
                you can provide some interesting sources about the person's story,
                even better.
@@ -66,7 +66,7 @@ const FaqPage: FC = () => {
 
           <Accordion.Item value="item-3">
             <Accordion.Trigger className="group flex w-full items-center justify-between p-3">
-              <span className="text-l font-bold">
+              <span className="text-lg">
                 Why are you using the names of countries that didn't exist at that point?
               </span>
               <span className="transition-transform">
@@ -75,10 +75,10 @@ const FaqPage: FC = () => {
               </span>
             </Accordion.Trigger>
             <Accordion.Content>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                Hold on tight, this will get long...
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                Many of the people featured here were born in places like Prussia.
                The concept of a nation can be a complex one, but I decided early on
                in the project to refer to cities as they are in the present day.
@@ -86,7 +86,7 @@ const FaqPage: FC = () => {
                called <em>Świebodzin, Poland</em> here — the modern country and
                endonym.
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                One exception is using the established English name where it's
                available, e.g. <em>Vienna</em> and not <em>Wien</em>. My project is
                in English and so I don't want to overcomplicate things by having to
@@ -97,7 +97,7 @@ const FaqPage: FC = () => {
                <em>Schwiebus, Prussia</em> (German/English mix, illogical and
                pointless for the intended audience).
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                But an exception to this, in turn, is for cases of those who
                perished in concentration camps: using the modern name plus the
                better-known German name in brackets, e.g.{' '}
@@ -106,7 +106,7 @@ const FaqPage: FC = () => {
                the person was murdered by Nazis in this repugnant, systematic
                manner.
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                To take a very topical example on the ethics of naming: many
                Ukrainians, if not most, are asking the world to refer to their
                capital city as <em>Kyiv</em> (Ukrainian transliteration) and not{' '}
@@ -120,7 +120,7 @@ const FaqPage: FC = () => {
 
           <Accordion.Item value="item-4">
             <Accordion.Trigger className="group flex w-full items-center justify-between p-3">
-              <span className="text-l font-bold">
+              <span className="text-lg">
                 What about non-binary or genderfluid people?
               </span>
               <span className="transition-transform">
@@ -129,17 +129,17 @@ const FaqPage: FC = () => {
               </span>
             </Accordion.Trigger>
             <Accordion.Content>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                In light of the political climate around the world, I want to make
                it crystal clear that I fully support you.
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                The question has come up before on how I recognise certain figures
                as women. Generally I go by whether their name is typically
                feminine, and whether they are referred to as "she" on Wikipedia and
                other resources.
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                As much as I would prefer not deferring to these assumptions, and
                not adhering to a gender binary in my work, the term "women" is what
                I have settled on. On the other hand, I understand many
@@ -150,7 +150,7 @@ const FaqPage: FC = () => {
                that if I do come across any trans women, they will{' '}
                <em>obviously</em> be treated as women).
               </p>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
                From what I can currently tell, there is no perfect answer — but if
                you are someone who is not cis and you have any ideas or feedback,
                feel free to reach out.
@@ -160,9 +160,8 @@ const FaqPage: FC = () => {
 
           <Accordion.Item value="item-5">
             <Accordion.Trigger className="group flex w-full items-center justify-between p-3">
-              <span className="text-l font-bold">
-                What ever happened to the detailed description of the life of the
-                person the street was named after?
+              <span className="text-lg">
+                What ever happened to the detail pages for the person the street was named after?
               </span>
               <span className="transition-transform">
                 <Plus className="h-5 w-5 group-data-[state=open]:hidden" />
@@ -170,9 +169,9 @@ const FaqPage: FC = () => {
               </span>
             </Accordion.Trigger>
             <Accordion.Content>
-              <p className="p-3 text-lg text-muted-foreground leading-relaxed">
-               Reasons for the disappearance of that are detailed <a href="/colophon"><u>here</u></a>. Whenever I get capacity to
-               think about how to make this site sustainably non-static again, they may well return...
+              <p className="p-3 text-base text-muted-foreground leading-relaxed">
+               Reasons for the disappearance of those are detailed <a href="/colophon"><u>here</u></a>. They may
+               return, but I wouldn't hold your breath.
               </p>
             </Accordion.Content>
           </Accordion.Item>

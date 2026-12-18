@@ -1,17 +1,26 @@
 import type React from 'react';
 import { FC } from 'react';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import './globals.css';
+import localFont from 'next/font/local';
+import '@/styles/globals.css';
 import Footer from '@/components/ui/footer';
 import Navbar from '@/components/ui/navbar';
 import { ThemeProvider } from "@/components/ui/theme/theme-provider"
 
-const inter = Inter({ subsets: ['latin'] });
+const fixel = localFont({
+  src: [
+    {
+      path: '../public/fonts/FixelText-Regular.woff2',
+      weight: '400'
+    },
+  ],
+  variable: '--font-fixel'
+})
+
 
 export const metadata: Metadata = {
-  title: 'named after women',
-  description: 'mapping out women\'s history in berlin',
+  title: 'Named After Women: Mapping out women\'s history in Berlin',
+  description: 'Mapping out women\'s history in Berlin',
 };
 
 const RootLayout: FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -25,7 +34,7 @@ const RootLayout: FC<{ children: React.ReactNode }> = ({ children }) => {
           crossOrigin=""
         />
       </head>
-      <body className={inter.className}>
+      <body className={fixel.className}>
         <ThemeProvider
             attribute="class"
             defaultTheme="dark"

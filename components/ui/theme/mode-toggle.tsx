@@ -27,8 +27,8 @@ const ModeToggle: FC = () => {
         </Button>
       </DropdownMenuTrigger>
 	  <DropdownMenuContent asChild align="end">
-      <div className="rounded-lg shadow-md bg-white dark:bg-neutral-900">
-	  	  {['light', 'dark', 'system'].map((mode) => (
+      <div className="rounded-lg shadow-md bg-background">
+	  	  {['light', 'dark'].map((mode) => (
   			  <DropdownMenuItem key={mode} className="p-2" onClick={() => setTheme(mode)}>
     		    {mode}
   			  </DropdownMenuItem>

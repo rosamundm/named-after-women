@@ -10,7 +10,7 @@ import MapWrapper from '@/components/ui/map/map-wrapper';
 import { getStreets } from '@/data/fetch';
 import { Street } from '@/types';
 
-// configuration for reloading data from Supabase every hour
+// config for reloading data from Supabase every hour
 export const revalidate = 3600
 
 const Home: FC = async () => {
@@ -29,33 +29,22 @@ const Home: FC = async () => {
   }
 
   return (
-    <div className="min-h-screen bg-background">
-      <div className="container mx-auto px-4 py-8">
-        <div className="flex justify-between items-start mb-8">
-          <div className="text-center flex-1">
-            <h1 className="text-4xl font-bold tracking-tight mb-4">
-              named after women
-            </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              mapping out women's history in berlin
-            </p>
-          </div>
-        </div>
-        <div className="mb-8">
-          <Card>
-            <CardHeader>
-              <CardTitle>Interactive Map</CardTitle>
-              <CardDescription>
-                Click on the markers to learn more about each street and the person
-                it's named after.
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <MapWrapper streets={streets} />
-            </CardContent>
-          </Card>
-        </div>
-
+    <div className="container mx-auto px-4 py-8">
+      <div className="mb-8">
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-xl">
+              Interactive Map
+            </CardTitle>
+            <CardDescription className="text-l">
+              Click on the markers to learn more about each street and the person
+              it's named after.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <MapWrapper streets={streets} />
+          </CardContent>
+        </Card>
       </div>
     </div>
   );

@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+
+    /*
+    define global values (HSL)
+    */
+
+    --white: 0 0% 100%;  /* FFFFFF */
+    --jet-black: 0 0% 4%;  /* 0A0A0A */
+    --periwinkle: 223 66% 86%;  /* C4D1F3 */
+    --indigo: 254 66% 15%;  /* 1F0F3D */
+    --dark-blue: 223 66% 41%;  /* 244BAE */
+
+    /*
+    light mode values for :root variables
+    */
+
+    --background: var(--white);
+    --foreground: var(--indigo);
+    --card: var(--periwinkle);
+    --card-foreground: var(--jet-black);
+    --popover: var(--white);
+    --popover-foreground: var(--jet-black);
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: var(--dark-blue);
+    --muted-foreground: var(--dark-blue);
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: var(--jet-black);
+    --radius: 0.5rem;
+  }
+
+  /*
+    dark mode values for :root variables
+  */
+
+  .dark {
+    --background: var(--jet-black);
+    --foreground: var(--white);
+    --card: var(--indigo);
+    --card-foreground: 0 0% 98%;
+    --popover: var(--jet-black);
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 234 71% 86%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
