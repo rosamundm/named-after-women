@@ -8,11 +8,11 @@ import { ThemeProvider } from './theme/theme-provider';
 const Navbar: FC = () => {
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <nav className="sticky top-0 z-50 w-full border-b bg-background backdrop-blur supports-[backdrop-filter]:bg-background">
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
 
-          <Link className="text-xl font-semibold" href="/">
+          <Link className="text-2xl font-semibold" href="/">
             Named After Women
           </Link>
 

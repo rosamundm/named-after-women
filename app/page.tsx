@@ -33,10 +33,10 @@ const Home: FC = async () => {
       <div className="mb-8">
         <Card>
           <CardHeader>
-            <CardTitle className="text-3xl">
+            <CardTitle className="text-xl">
               Interactive Map
             </CardTitle>
-            <CardDescription className="text-xl">
+            <CardDescription className="text-l">
               Click on the markers to learn more about each street and the person
               it's named after.
             </CardDescription>
