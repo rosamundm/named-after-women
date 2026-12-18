@@ -18,16 +18,19 @@ body {
     /*
     define global values (HSL)
     */
-    --white: 0 0% 100%;
-    --jet-black: 0 0% 3.9%;
-    --periwinkle: 223 66% 86%;
-    --indigo: 254 66% 15%;
+
+    --white: 0 0% 100%;  /* FFFFFF */
+    --jet-black: 0 0% 4%;  /* 0A0A0A */
+    --periwinkle: 223 66% 86%;  /* C4D1F3 */
+    --indigo: 254 66% 15%;  /* 1F0F3D */
+    --dark-blue: 223 66% 41%;  /* 244BAE */
 
     /*
     light mode values for :root variables
     */
-    --background: var(--periwinkle);
-    --foreground: var(--jet-black);
+
+    --background: var(--white);
+    --foreground: var(--indigo);
     --card: var(--periwinkle);
     --card-foreground: var(--jet-black);
 
@@ -39,7 +42,7 @@ body {
     --primary-foreground: 0 0% 98%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
+    --muted: var(--dark-blue);
     --muted-foreground: 0 0% 45.1%;
     --accent: 0 0% 96.1%;
     --accent-foreground: 0 0% 9%;
@@ -67,8 +70,9 @@ body {
   /*
     dark mode values for :root variables
   */
+
   .dark {
-    --background: var(--indigo);
+    --background: var(--jet-black);
     --foreground: var(--white);
     --card: var(--indigo);
     --card-foreground: 0 0% 98%;
