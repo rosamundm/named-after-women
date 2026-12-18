@@ -97,6 +97,10 @@ const ColophonPage: FC = () => {
             is hosted on Vercel, both of which are in AWS EU-West-1 (long-term, I hope
             to find an alternative solution).
           </p>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            The font used on these site's pages is <a href="https://fixel.macpaw.com/"><u>Fixel by MacPaw</u></a>,
+            kindly made available for use under the Open Font Licence.
+          </p>
           <h2 className="text-xl font-bold mb-4">AI transparency note:</h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
             I used{' '}
