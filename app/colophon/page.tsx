@@ -16,7 +16,7 @@ const ColophonPage: FC = () => {
             This site as it exists today is possible thanks to the following technologies,
             most of them open-source:
           </h2>
-          <ul className="list-disc list-inside text-muted-foreground">
+          <ul className="list-disc list-inside text-lg text-muted-foreground">
             <li>
               <a href="https://www.typescriptlang.org/">
                 TypeScript
@@ -82,7 +82,7 @@ const ColophonPage: FC = () => {
             Backend
           </h2>
 
-          <ul className="list-disc list-inside text-muted-foreground">
+          <ul className="list-disc list-inside text-lg text-muted-foreground">
             <li>
               <a href="https://www.djangoproject.com/">
                 Django
@@ -104,7 +104,7 @@ const ColophonPage: FC = () => {
             Frontend
           </h2>
 
-          <ul className="list-disc list-inside text-muted-foreground">
+          <ul className="list-disc list-inside text-lg text-muted-foreground">
             <li>
               <a href="https://react.dev/">
                 React
@@ -113,7 +113,7 @@ const ColophonPage: FC = () => {
             <li>
               <a href="https://www.netlify.com/">
                 Netlify
-              </a>.
+              </a>
             </li>
           </ul>
           <p className="text-lg text-muted-foreground leading-relaxed">
@@ -121,7 +121,7 @@ const ColophonPage: FC = () => {
             street data — which there was a lot of. Here's a rough sketch of my
             process:
           </p>
-          <ul className="list-disc list-inside text-muted-foreground">
+          <ul className="list-disc list-inside text-lg text-muted-foreground">
             <li>
               Use a combination of a custom web scraper and manual research to
               identify the relevant streets, women linked to them, and core
