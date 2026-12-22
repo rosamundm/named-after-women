@@ -17,7 +17,6 @@ const fixel = localFont({
   variable: '--font-fixel'
 })
 
-
 export const metadata: Metadata = {
   title: 'Named After Women: Mapping out women\'s history in Berlin',
   description: 'Mapping out women\'s history in Berlin',

@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-fixel), Arial, Helvetica, sans-serif;
 }
 
 @layer utilities {
@@ -54,12 +54,13 @@ body {
   */
 
   .dark {
+    --map-tiles-filter: brightness(0.6) invert(1) contrast(3) hue-rotate(200deg) saturate(0.3) brightness(0.7);
     --background: var(--jet-black);
     --foreground: var(--white);
     --card: var(--indigo);
     --card-foreground: 0 0% 98%;
     --popover: var(--jet-black);
-    --popover-foreground: 0 0% 98%;
+    --popover-foreground:var(--white);
     --primary: 0 0% 98%;
     --primary-foreground: 0 0% 9%;
     --secondary: 0 0% 14.9%;
@@ -72,6 +73,12 @@ body {
     --input: 0 0% 14.9%;
     --ring: 0 0% 83.1%;
   }
+}
+
+@media (prefers-color-scheme: dark) {
+    .map-tiles {
+        filter:var(--map-tiles-filter, none);
+	}
 }
 
 @layer base {
@@ -99,4 +106,36 @@ body {
     text-decoration: underline;
     text-underline-offset: 4px;
   }
+}
+
+/* Leaflet overrides to support dark mode */
+
+.leaflet-popup .leaflet-popup-content-wrapper,
+.leaflet-popup .leaflet-popup-tip {
+  background: hsl(var(--popover));
+  color: hsl(var(--popover-foreground));
+}
+
+.leaflet-popup .leaflet-popup-content-wrapper {
+  border-radius: var(--radius);
+}
+
+.leaflet-popup .leaflet-popup-close-button {
+  color: hsl(var(--muted-foreground));
+}
+
+.leaflet-popup .leaflet-popup-close-button:hover {
+  color: hsl(var(--popover-foreground));
+}
+
+.leaflet-control-container .leaflet-control-zoom-in,
+.leaflet-control-container .leaflet-control-zoom-out {
+  background: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+}
+
+.leaflet-control-container .leaflet-control-zoom-in:hover,
+.leaflet-control-container .leaflet-control-zoom-out:hover {
+  background: hsl(var(--indigo));
+  color: hsl(var(--periwinkle));
 }

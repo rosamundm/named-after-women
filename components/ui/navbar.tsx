@@ -12,7 +12,7 @@ const Navbar: FC = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
 
-          <Link className="text-2xl font-semibold" href="/">
+          <Link className="text-2xl" href="/">
             Named After Women
           </Link>
 

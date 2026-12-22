@@ -24,3 +24,13 @@ export const camelizeStreetProps = (streets: UpstreamStreet[]): Street[] =>
       imagePath: street.image_path,
       tags: street.tags
 }))
+
+export const checkAllEponymValuesTrue = (street: Street, fn = Boolean) => {
+  const arr = [
+    street.eponymDateOfBirth,
+    street.eponymPlaceOfBirth,
+    street.eponymDateOfDeath,
+    street.eponymPlaceOfDeath,
+  ];
+  return arr.every(fn);
+};
