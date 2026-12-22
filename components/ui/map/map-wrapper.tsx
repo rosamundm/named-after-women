@@ -1,19 +1,19 @@
 'use client';
 
 import { useState } from 'react';
-import { Street } from '@/types';
+import { UpstreamStreet } from '@/types';
 import { DropdownGroup, DropdownState } from '../dropdowns';
 
 import Map from './map';
 
 type MapWrapperProps = {
-  streets: Street[];
+  streets: UpstreamStreet[];
 };
 
 const MapWrapper = ({ streets }: MapWrapperProps) => {
     const [dropdownFilters, setDropdownFilters] = useState<DropdownState>({
         tag: 'all',
-        district: 'all'
+        borough: 'all'
     });
 
     return (

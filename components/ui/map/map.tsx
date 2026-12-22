@@ -7,8 +7,15 @@ import 'leaflet/dist/leaflet.css';
 
 import { MapContainer, Marker, Popup, TileLayer } from './map-components';
 import MapLoading from '@/components/ui/map/map-loading';
-import { camelizeStreetProps, checkAllEponymValuesTrue } from '@/hooks/helpers';
-import { MapProps } from '@/types';
+import { camelizeStreetProps, filterDropdownData } from '@/hooks/helpers';
+import {
+  birthDeathValuesUnavailable,
+  descriptionAvailable,
+  eponymValuesAreTruthy,
+  imageAvailable,
+  stillLivingPerson
+} from '@/hooks/popover-filters';
+import { MapProps, Street } from '@/types';
 
 const Map: FC<MapProps> = ({ streets, filters }: MapProps) => {
   const [isClient, setIsClient] = useState(false);
@@ -25,14 +32,13 @@ const Map: FC<MapProps> = ({ streets, filters }: MapProps) => {
     return <MapLoading />;
   }
 
-  const { tag: tagFilter, district: districtFilter } = filters; 
+  const { tag: tagFilter, borough: boroughFilter } = filters;
   const camelizedStreets = camelizeStreetProps(streets);
+  const filteredData = filterDropdownData(camelizedStreets, tagFilter, boroughFilter);
 
-  const filteredData = camelizedStreets.filter((street) => {
-    const tagMatch = !tagFilter || tagFilter === 'all' || (street.tags && street.tags.includes(tagFilter));
-    const districtMatch = !districtFilter || districtFilter === 'all' || street.district === districtFilter;
-    return tagMatch && districtMatch;
-  });
+  if (!filteredData || filteredData.length === 0) {
+    return <MapLoading />;
+  }
 
   return (
     <div className="space-y-6 p-6">
@@ -44,7 +50,7 @@ const Map: FC<MapProps> = ({ streets, filters }: MapProps) => {
           style={mapDimensions}
         >
           <TileLayer className="map-tiles" attribution={attribution} url={url} />
-          {filteredData.map((street, i) => (
+          {filteredData?.map((street: Street, i: number) => (
             <Marker key={i} position={street.geocode}>
               <Popup>
                 <div className="p-2 min-w-[200px]">
@@ -54,43 +60,36 @@ const Map: FC<MapProps> = ({ streets, filters }: MapProps) => {
                     </div>
                   </div>
 
-                  {/* birth/death details not filled out yet */}
-                  {!street.eponymDateOfBirth &&
-                    !street.eponymPlaceOfBirth &&
-                    !street.eponymDateOfDeath &&
-                    !street.eponymPlaceOfDeath && (
-                      <p className="text-xs text-bold">
-                        Named after {street.eponymName}
-                      </p>
+                  {birthDeathValuesUnavailable(street) && (
+                    <p className="text-xs text-bold">
+                      Named after {street.eponymName}
+                    </p>
                   )}
 
-                  {/* person is still living (only in 2 cases, I think!) */}
-                  {street.eponymDateOfBirth &&
-                    street.eponymPlaceOfBirth &&
-                    !street.eponymDateOfDeath &&
-                    !street.eponymPlaceOfDeath && (
+                  {stillLivingPerson(street) && (
                       <p className="text-xs text-bold">
                         Named after {street.eponymName}, born{' '}
                         {street.eponymDateOfBirth} in{' '}
                         {street.eponymPlaceOfBirth}
                       </p>
                     )}
+                  
                   {/* happy path */}
-                  {checkAllEponymValuesTrue(street) && (
+                  {eponymValuesAreTruthy(street) && (
                     <p className="text-xs text-bold">
                       Named after {street.eponymName},{' '}
                       {street.eponymDateOfBirth} ({street.eponymPlaceOfBirth}) -{' '}
                       {street.eponymDateOfDeath} ({street.eponymPlaceOfDeath})
                     </p>
                   )}
-                  {/* description is available */}
-                  {street.eponymDescription && (
+                  
+                  {descriptionAvailable(street) && (
                     <p className="text-xs mb-2">
                       {parse(String(street.eponymDescription))}
                     </p>
                   )}
-                  {/* image is available */}
-                  {street.imagePath && <img src={street.imagePath}></img>}
+
+                  {imageAvailable(street) && <img src={street.imagePath ?? undefined}></img>}
                 </div>
               </Popup>
             </Marker>

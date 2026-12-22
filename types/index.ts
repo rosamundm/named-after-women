@@ -45,7 +45,7 @@ export interface UpstreamStreet {
 
 export interface Street {
   name: string;
-  district: Borough;
+  borough: Borough;
   geocode: [number, number];
   entryComplete: boolean;
   eponymName: string;
@@ -62,7 +62,7 @@ export interface MapProps {
   streets: UpstreamStreet[];
   filters: {
     tag: Tag;
-    district: Borough;
+    borough: Borough;
   }
 }
 

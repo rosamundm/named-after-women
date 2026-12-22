@@ -7,26 +7,27 @@ import { useTheme } from 'next-themes';
 import * as Select from '@radix-ui/react-select';
 import { CheckIcon, ChevronDownIcon } from '@radix-ui/react-icons';
 
-import { Borough, Street, Tag } from '@/types';
+import { Borough, UpstreamStreet, Tag } from '@/types';
 import { boroughNames, getTagInfo } from '@/data/filterInfo';
 
 type Filters = {
     tag: Tag;
-    district: Borough;  // todo: change to "borough" if/when column name changes
+    borough: Borough;
 }
 
 export interface DropdownState {
   tag: Tag;
-  district: Borough;  // todo: change to "borough" if/when column name changes
+  borough: Borough;
 }
 
 interface DropdownGroupProps { 
-    data: Street[];
+    data: UpstreamStreet[];
     filters?: DropdownState;
     setFilters: React.Dispatch<React.SetStateAction<DropdownState>>;
 }
 
 // todo:
+// - convert UpstreamStreet[] to Street[] before filtering
 // - would be better as a multi-select dropdown
 // - map dropdowns in some way, despite varying filter logic between filter type, to make component smaller
 // - add proper design system instead of inline styles
@@ -94,11 +95,11 @@ export const DropdownGroup: FC<DropdownGroupProps> = ({ data, filters, setFilter
                 </Select.Root>
                 </div>
 
-            {/* district filter */}
+            {/* borough filter */}
             <div className="flex-1">
                 <Select.Root
-                    value={filters?.district || 'all'}
-                    onValueChange={(value) => handleFilterChange('district', value as Borough)}
+                    value={filters?.borough || 'all'}
+                    onValueChange={(value) => handleFilterChange('borough', value as Borough)}
                     max-w
                 >
                     <Select.Trigger className="bg-popover text-popover-foreground flex items-center justify-between w-full px-3 py-2 border rounded">
