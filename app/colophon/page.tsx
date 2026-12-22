@@ -12,41 +12,110 @@ const ColophonPage: FC = () => {
         </header>
 
         <main className="space-y-8">
-          <h2 className="text-xl font-bold mb-4">
-            Here's some information for those interested in the technical
-            composition and journey of this site.
+          <h2 className="text-2xl mb-4">
+            This site as it exists today is possible thanks to the following technologies,
+            most of them open-source:
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            I released the site for the first time in May 2023 after ideating
-            and building for about a year, using the following:
-          </p>
           <ul className="list-disc list-inside">
             <li>
-              Backend built with{' '}
+              <a href="https://www.typescriptlang.org/">
+                TypeScript
+              </a>
+            </li>
+            <li>
+              <a href="https://nextjs.org/">
+                Next JS
+              </a>
+            </li>
+            <li>
+              <a href="https://www.radix-ui.com/">
+                Radix UI
+              </a>
+            </li>
+            <li>
+              <a href="https://lucide.dev/">
+                Lucide
+              </a>
+            </li>
+            <li>
+              <a href="https://tailwindcss.com/">
+                Tailwind CSS
+              </a>
+            </li>
+            <li>
+              <a href="https://www.openstreetmap.org/">
+                Open Street Map
+              </a>
+            </li>
+            <li>
+              <a href="https://leafletjs.com/">
+                Leaflet JS 🇺🇦
+              </a>
+            </li>
+            <li>
+              <a href="https://fixel.macpaw.com/">
+                Fixel by MacPaw 🇺🇦
+              </a>
+            </li>
+            <li>
+              <a href="https://supabase.com/">
+                Supabase
+              </a>
+            </li>
+            <li>
+              <a href="https://vercel.com/">
+                Vercel
+              </a>
+            </li>
+          </ul>
+
+          <h2 className="text-2xl mb-4">
+            But it started out quite differently.
+          </h2>
+
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            After ideating and building for about a year, I released the site for the
+            first time in May 2023 as the combination of two distinct entities:
+          </p>
+
+          <h2 className="text-xl mb-4">
+            Backend
+          </h2>
+
+          <ul className="list-disc list-inside">
+            <li>
               <a href="https://www.djangoproject.com/">
                 <u>Django</u>
-              </a>{' '}
-              and{' '}
+              </a>
+            </li>
+            <li>
               <a href="https://www.django-rest-framework.org/">
                 <u>Django REST Framework</u>
               </a>
-              , deployed on{' '}
-              <a href="https://eu.pythonanywhere.com/">PythonAnywhere</a>;
             </li>
             <li>
-              Frontend built with{' '}
+              <a href="https://eu.pythonanywhere.com/"><u>PythonAnywhere</u></a>
+            </li>
+          </ul>
+
+          <h2 className="text-xl mb-4">
+            Frontend
+          </h2>
+
+          <ul className="list-disc list-inside">
+            <li>
               <a href="https://react.dev/">
                 <u>React</u>
-              </a>{' '}
-              and{' '}
-              <a href="https://tailwindcss.com/">
-                <u>Tailwind</u>
               </a>
-              , deployed on <a href="https://www.netlify.com/">Netlify</a>.
+            </li>
+            <li>
+              <a href="https://www.netlify.com/">
+                <u>Netlify</u>
+              </a>.
             </li>
           </ul>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            I was essentially using Django as a CMS to enter and manage the
+            I was essentially using the native Django Admin as a CMS to enter and manage the
             street data — which there was a lot of. Here's a rough sketch of my
             process:
           </p>
@@ -90,18 +159,13 @@ const ColophonPage: FC = () => {
             Women.
           </p>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            In May 2025, I made the decision to do a technical overhaul and
-            turn the site into a more static monorepo, which has been a relief in terms
-            of cost, performance, maintainability, and security.
-            The street data is now queried from a Supabase instance, and the site itself
-            is hosted on Vercel, both of which are in AWS EU-West-1 (long-term, I hope
-            to find an alternative solution).
+            In May 2025, I made the decision to do a technical overhaul. Instead of having
+            two separate repositories for the backend and frontend, I turned the site into
+            a monorepo that is more static, with street data now queried from a Supabase instance.
+            This has been a relief in terms of cost, performance, maintainability, and security.
           </p>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            The font used on these site's pages is <a href="https://fixel.macpaw.com/"><u>Fixel by MacPaw</u></a>,
-            kindly made available for use under the Open Font Licence.
-          </p>
-          <h2 className="text-xl font-bold mb-4">AI transparency note:</h2>
+
+          <h2 className="text-2xl mb-4">AI transparency note</h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
             I used{' '}
             <a href="https://v0.dev/">
