@@ -11,12 +11,12 @@ const ColophonPage: FC = () => {
           <div className="w-24 h-1 bg-primary mx-auto"></div>
         </header>
 
-        <main className="space-y-8">
+        <main className="content space-y-8">
           <h2 className="text-2xl mb-4">
             This site as it exists today is possible thanks to the following technologies,
             most of them open-source:
           </h2>
-          <ul className="list-disc list-inside">
+          <ul className="list-disc list-inside text-muted-foreground">
             <li>
               <a href="https://www.typescriptlang.org/">
                 TypeScript
@@ -82,19 +82,21 @@ const ColophonPage: FC = () => {
             Backend
           </h2>
 
-          <ul className="list-disc list-inside">
+          <ul className="list-disc list-inside text-muted-foreground">
             <li>
               <a href="https://www.djangoproject.com/">
-                <u>Django</u>
+                Django
               </a>
             </li>
             <li>
               <a href="https://www.django-rest-framework.org/">
-                <u>Django REST Framework</u>
+                Django REST Framework
               </a>
             </li>
             <li>
-              <a href="https://eu.pythonanywhere.com/"><u>PythonAnywhere</u></a>
+              <a href="https://eu.pythonanywhere.com/">
+                PythonAnywhere
+              </a>
             </li>
           </ul>
 
@@ -102,15 +104,15 @@ const ColophonPage: FC = () => {
             Frontend
           </h2>
 
-          <ul className="list-disc list-inside">
+          <ul className="list-disc list-inside text-muted-foreground">
             <li>
               <a href="https://react.dev/">
-                <u>React</u>
+                React
               </a>
             </li>
             <li>
               <a href="https://www.netlify.com/">
-                <u>Netlify</u>
+                Netlify
               </a>.
             </li>
           </ul>
@@ -119,7 +121,7 @@ const ColophonPage: FC = () => {
             street data — which there was a lot of. Here's a rough sketch of my
             process:
           </p>
-          <ul className="list-disc list-inside">
+          <ul className="list-disc list-inside text-muted-foreground">
             <li>
               Use a combination of a custom web scraper and manual research to
               identify the relevant streets, women linked to them, and core
@@ -148,7 +150,7 @@ const ColophonPage: FC = () => {
           <p className="text-lg text-muted-foreground leading-relaxed">
             And for a while, this kind of worked. I spoke about the project at{' '}
             <a href="https://www.youtube.com/watch?v=quuJomdu568">
-              <u>conferences</u>
+              conferences
             </a>{' '}
             and meetups. I was super proud of it and saw lots of potential in
             it. However, I knew it was going to take forever to complete. After
@@ -169,7 +171,7 @@ const ColophonPage: FC = () => {
           <p className="text-lg text-muted-foreground leading-relaxed">
             I used{' '}
             <a href="https://v0.dev/">
-              <u>v0</u>
+              v0
             </a>{' '}
             to bootstrap the basic shell of the 2025 redesign to enable
             me to focus my energies on other aspects. I then made a

@@ -14,7 +14,7 @@ const AboutPage: FC = () => {
         </header>
 
 
-        <main className="space-y-8 pt-6">
+        <main className="content space-y-8 pt-6">
           <h2 className="text-2xl mb-4">
             Hello and welcome!
           </h2>
@@ -22,14 +22,14 @@ const AboutPage: FC = () => {
             This is a project documenting all the streets in Berlin, Germany that
             are named after a woman. Why? Because {' '}
             <a href="https://www.rbb24.de/panorama/beitrag/2025/05/berlin-strassen-plaetze-namen-frauen-maenner-bezirke.html">
-              <u>less than 5% of Berlin's streets and squares are named after women,
-            compared to nearly 29% named after men</u>
+            less than 5% of Berlin's streets and squares are named after women,
+            compared to nearly 29% named after men
             </a>
             . To counter this, a quota is in effect in certain boroughs (like Friedrichshain-Kreuzberg),
             meaning that any new street built must be named after a woman. This is part of what's
             known as{' '}
             <a href="https://en.wikipedia.org/wiki/Gender_mainstreaming">
-              <u>gender mainstreaming</u>
+              gender mainstreaming
             </a>
             .
           </p>
@@ -66,13 +66,13 @@ const AboutPage: FC = () => {
           <p className="text-xl text-muted-foreground tracking-wide">
             Some other core concepts guiding this project are{' '}
               <a href="https://en.wikipedia.org/wiki/Digital_humanities">
-                <u>digital humanities</u>
+                digital humanities
               </a>,{' '}
               <a href="https://en.wikipedia.org/wiki/Psychogeography">
-                <u>psychogeography</u>
+                psychogeography
               </a>, and{' '}
               <a href="https://en.wikipedia.org/wiki/Geocaching">
-                <u>geocaching</u>
+                geocaching
               </a>.
           </p>
 
@@ -80,7 +80,7 @@ const AboutPage: FC = () => {
             About the creator
           </h2>
           <p className="text-xl text-muted-foreground tracking-wide">
-            <a href={getWebsite()}><u>My name is Rosamund</u></a>.
+            <a href={getWebsite()}>My name is Rosamund</a>.
             I'm a Berlin-based software developer with a background in translation and
             writing, originally from the UK. I've always been obsessed with maps and
             streets, even designing my own towns as a kid...
@@ -100,11 +100,11 @@ const AboutPage: FC = () => {
           <p className="text-xl text-muted-foreground tracking-wide">
             Details about how I built the project are{' '}
             <a href="/colophon">
-              <u>here</u>
+              here
             </a>
             . Questions about the project's contents are answered{' '}
             <a href="/faq">
-              <u>here</u>
+              here
             </a>
             .
           </p>

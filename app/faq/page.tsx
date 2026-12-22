@@ -170,7 +170,7 @@ const FaqPage: FC = () => {
             </Accordion.Trigger>
             <Accordion.Content>
               <p className="p-3 text-base text-muted-foreground leading-relaxed">
-               Reasons for the disappearance of those are detailed <a href="/colophon"><u>here</u></a>. They may
+               Reasons for the disappearance of those are detailed <a href="/colophon">here</a>. They may
                return, but I wouldn't hold your breath.
               </p>
             </Accordion.Content>

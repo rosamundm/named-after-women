@@ -19,14 +19,16 @@ const ImpressumPage: FC = () => {
           <div className="w-24 h-1 bg-primary mx-auto"></div>
         </header>
 
-        <main className="space-y-8">
+        <main className="content space-y-8">
           <h2 className="text-xl font-bold mb-4">Angaben gemäß §5 TMG</h2>
-          <ul className="text-lg text-muted-foreground leading-relaxed">
+          <div>
             {getImpressumAddress() &&
               getImpressumAddress()?.map((line: string, i: number) => (
-                <li key={i}>{line}</li>
+                <p className="text-lg text-muted-foreground leading-relaxed" key={i}>
+                  {line}
+                </p>
               ))}
-          </ul>
+          </div>
           <p className="text-lg text-muted-foreground leading-relaxed">
             <strong>E-Mail:</strong> {getImpressumEmail()}
           </p>
