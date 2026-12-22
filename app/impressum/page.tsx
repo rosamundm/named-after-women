@@ -1,12 +1,8 @@
 import { FC } from 'react';
+import { getImpressumAddress, getImpressumEmail } from '@/hooks/helpers';
 
-const getImpressumAddress = (): string[] | undefined => {
-  if (process.env.IMPRESSUM_ADDRESS) {
-    return process.env.IMPRESSUM_ADDRESS.split(',');
-  }
-};
-
-const getImpressumEmail = (): string | undefined => process.env.IMPRESSUM_EMAIL;
+const address = getImpressumAddress();
+const email = getImpressumEmail();
 
 const ImpressumPage: FC = () => {
   return (
@@ -22,15 +18,14 @@ const ImpressumPage: FC = () => {
         <main className="content space-y-8">
           <h2 className="text-xl font-bold mb-4">Angaben gemäß §5 TMG</h2>
           <div>
-            {getImpressumAddress() &&
-              getImpressumAddress()?.map((line: string, i: number) => (
-                <p className="text-lg text-muted-foreground leading-relaxed" key={i}>
-                  {line}
-                </p>
-              ))}
+            {address?.map((line: string, i: number) => (
+              <p className="text-lg text-muted-foreground leading-relaxed" key={i}>
+                {line}
+              </p>
+            ))}
           </div>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            <strong>E-Mail:</strong> {getImpressumEmail()}
+            <strong>E-Mail:</strong> {email}
           </p>
 
           <h2 className="text-xl font-bold mb-4">Haftung für Inhalte</h2>
